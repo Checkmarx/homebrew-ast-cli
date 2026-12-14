@@ -5,12 +5,12 @@
 class AstCli < Formula
   desc "CLI for Checkmarx One"
   homepage "https://github.com/Checkmarx/ast-cli"
-  version "2.3.74"
+  version "2.3.75"
   license "Apache"
 
   on_macos do
-    url "https://github.com/Checkmarx/ast-cli/releases/download/2.3.74/ast-cli_2.3.74_darwin_x64.tar.gz"
-    sha256 "38e8320c0d5ddff4891a27c5eb4d7ce63d82feb9514903f0af2a449b85e0820e"
+    url "https://github.com/Checkmarx/ast-cli/releases/download/2.3.75/ast-cli_2.3.75_darwin_x64.tar.gz"
+    sha256 "6b3477ed42193a13d3375de251b4e3e6a3d8f1257c00bba924f4f846ac8df722"
 
     def install
       bin.install "cx"
@@ -28,8 +28,8 @@ class AstCli < Formula
 
   on_linux do
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/Checkmarx/ast-cli/releases/download/2.3.74/ast-cli_2.3.74_linux_armv6.tar.gz"
-      sha256 "67154fd44c498cf0f67b43bf17b3882e8677b72d1b090a8290f405c547908fcf"
+      url "https://github.com/Checkmarx/ast-cli/releases/download/2.3.75/ast-cli_2.3.75_linux_armv6.tar.gz"
+      sha256 "62e2b8be9f266af1e3ba6617b9b4238ab9446cee6e0d9a60441b7b0888edf764"
 
       def install
         bin.install "cx"
@@ -45,8 +45,8 @@ class AstCli < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Checkmarx/ast-cli/releases/download/2.3.74/ast-cli_2.3.74_linux_arm64.tar.gz"
-      sha256 "bf0adfdc96ec2c62a9854b48d1906292e5b8002f49693078f2b01d2bb41887d3"
+      url "https://github.com/Checkmarx/ast-cli/releases/download/2.3.75/ast-cli_2.3.75_linux_arm64.tar.gz"
+      sha256 "26eb0849da3fb369be194560e7716555c03706ae2af73b935598b69860f17eb5"
 
       def install
         bin.install "cx"
@@ -62,8 +62,8 @@ class AstCli < Formula
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Checkmarx/ast-cli/releases/download/2.3.74/ast-cli_2.3.74_linux_x64.tar.gz"
-      sha256 "004fba9d76c1714fd733de53f8a43fda2386f80b2f7e73528903e4107c0761fe"
+      url "https://github.com/Checkmarx/ast-cli/releases/download/2.3.75/ast-cli_2.3.75_linux_x64.tar.gz"
+      sha256 "1984d94b151216bdd57fcef545638fd1fb1f223581cea51b5523d515c3248baa"
 
       def install
         bin.install "cx"
